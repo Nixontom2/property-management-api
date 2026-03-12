@@ -10,3 +10,9 @@ Simple REST API built with ASP.NET Core.
 ## Run
 dotnet restore
 dotnet run
+## API Endpoints
+
+GET /api/property  
+POST /api/property  
+PUT /api/property/{id}  
+DELETE /api/property/{id}
